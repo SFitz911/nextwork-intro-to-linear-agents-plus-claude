@@ -1,0 +1,34 @@
+{
+ "title": "Issue board for a tiny recipe app (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "You keep an issue board for the team building Crumb, a recipe-sharing app. Each issue has: id (CRB-n), title, status (Backlog, Todo, Doing, Done), owner, and a one-line description. When I ask for changes, print the full updated board as a table."
+  },
+  {
+   "heading": "Setting up the board"
+  },
+  {
+   "say": "Create five issues: search is slow with 1000+ recipes (owner Ali), photo upload fails on Android (owner Mei), add a 'cooked it' button (owner Ali), password reset email lands in spam (owner Tom), photo upload broken on some phones (owner Mei). Put them all in Backlog."
+  },
+  {
+   "heading": "Working through chat"
+  },
+  {
+   "say": "Move the spam problem to Doing and the search one to Todo. Then give me a three-line status for Friday's standup."
+  },
+  {
+   "say": "Do any two issues look like the same bug? Suggest which to merge and how you'd label it."
+  },
+  {
+   "heading": "A routine I repeat"
+  },
+  {
+   "say": "Every Monday I archive Done issues, bump anything stuck in Doing for over a week, and post a summary. Write that as a reusable step-by-step routine you could follow when I say 'Monday sweep'."
+  },
+  {
+   "say": "Monday sweep."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
